@@ -20,7 +20,7 @@ cask "aziron" do
   app "Aziron.app"
 
   zap trash: [
-    "~/Library/Application Support/Aziron",
+    "~/Library/Application Support/Aziron/Desktop",
     "~/Library/Application Support/Aziron Desktop",
     "~/Library/Caches/Aziron Desktop",
     "~/Library/Caches/com.aziro.aziron.desktop",
