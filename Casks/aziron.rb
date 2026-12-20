@@ -1,9 +1,9 @@
 cask "aziron" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.8"
-  sha256 arm:   "436e5aa12728288f3528bc002d3b79bc523604ac2223f88d8e3e21baab9d97e1",
-         intel: "5006292ece18024f76995c7854e2f0e89a3edb5e546bcfa83f311faeb5d29521"
+  version "0.2.9"
+  sha256 arm:   "1899e96b641fbbf08208d32cab4705493343888360742bf187f7e57d3aa7b432",
+         intel: "8a01a7e28da38d7c9331eabd530eb0078ea7fa406ed3dc62e2c7589b78c61741"
 
   url "https://github.com/aziron-ai/aziron/releases/download/v#{version}/Aziron-#{version}-#{arch}.dmg"
   name "Aziron"
