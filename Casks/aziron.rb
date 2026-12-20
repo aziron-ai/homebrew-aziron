@@ -5,8 +5,7 @@ cask "aziron" do
   sha256 arm:   "436e5aa12728288f3528bc002d3b79bc523604ac2223f88d8e3e21baab9d97e1",
          intel: "5006292ece18024f76995c7854e2f0e89a3edb5e546bcfa83f311faeb5d29521"
 
-  url "https://github.com/aziron-ai/aziron/releases/download/v#{version}/Aziron-#{version}-#{arch}.dmg",
-      verified: "github.com/aziron-ai/aziron/"
+  url "https://github.com/aziron-ai/aziron/releases/download/v#{version}/Aziron-#{version}-#{arch}.dmg"
   name "Aziron"
   desc "Desktop app for Aziron"
   homepage "https://www.aziro.com"
@@ -16,7 +15,7 @@ cask "aziron" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Aziron.app"
 
